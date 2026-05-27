@@ -1,5 +1,3 @@
-# com.nutrak.app
-
 # Política de privacidad de Nutrak
 **Última actualización:** 27 de mayo de 2026
 
@@ -7,7 +5,9 @@
 Nutrak es una aplicación de seguimiento nutricional desarrollada por Javier Moreno Vignote.
 
 ## 2. Resumen
-Nutrak es una app local: tu perfil, comidas, peso y el resto de información se guardan solo en tu teléfono o tablet. El desarrollador no recibe, no almacena ni tiene acceso a esos datos. No es necesario crear una cuenta para usar la app. No vendemos tus datos personales. 
+Nutrak es una app local: tu perfil, comidas, peso y el resto de información se guardan solo en tu teléfono o tablet. El desarrollador no recibe, no almacena ni tiene acceso a esos datos. No es necesario crear una cuenta para usar la app. No vendemos tus datos personales.
+
+Contacto: jmvdevelops@gmail.com
 
 ## 3. Datos que recopilamos y tratamos
 La app puede almacenar localmente, con tu consentimiento al usarla:
